@@ -1,0 +1,37 @@
+baseURL = 'https://your-site.netlify.app'
+languageCode = 'zh-CN'
+title = 'Nari的小角落'
+theme = 'PaperMod'
+
+[params]
+  author = 'Nari'
+  description = '记录生活，分享思考'
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+[params.homeInfoParams]
+  Title = 'Hi, 欢迎来到我的小角落 👋'
+  Content = '这里记录着我的生活、思考和碎碎念。随意逛逛，希望有你喜欢的内容~'
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/yourusername"
+
+[menu]
+  [[menu.main]]
+    identifier = 'home'
+    name = '🏠 首页'
+    url = '/'
+    weight = 10
+  [[menu.main]]
+    identifier = 'posts'
+    name = '📝 文章'
+    url = '/posts/'
+    weight = 20
+  [[menu.main]]
+    identifier = 'about'
+    name = '👤 关于'
+    url = '/about/'
+    weight = 30
